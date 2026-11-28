@@ -11,14 +11,14 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 
-import { useCompilerKernel } from './useCompilerKernel';
-import { useDebounce } from './useDebounce';
 import {
   getTypeScriptCompilerOptions,
   toKernelCompilerOptions,
   type CompilerOptionsPreset,
   type TypeScriptConfig,
 } from '../components/editors/EditorConfig';
+import { useCompilerKernel } from './useCompilerKernel';
+import { useDebounce } from './useDebounce';
 
 import type { NormalizedDiagnostic } from '../core/compiler/analyze';
 import type { CompilerOptionsJson } from '../core/compiler/kernel-protocol';

@@ -9,8 +9,8 @@
  * 0-based end offset (`start + length`) against the analysed text.
  */
 
-import type { CodeEditorMarker, CodeEditorMarkerSeverity } from './CodeEditor';
 import type { NormalizedDiagnostic } from '../../core/compiler/analyze';
+import type { CodeEditorMarker, CodeEditorMarkerSeverity } from './CodeEditor';
 
 const SEVERITY: Readonly<Record<NormalizedDiagnostic['category'], CodeEditorMarkerSeverity>> = {
   error: 'Error',

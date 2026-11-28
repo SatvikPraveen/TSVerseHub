@@ -2,13 +2,13 @@
 
 import { useState, useCallback, useRef, useEffect, useMemo } from 'react';
 
+import { useTypeAtCursor } from '../../hooks/useCompilerKernel';
+import { useLocalStorage } from '../../hooks/useLocalStorage';
+import { usePlaygroundCompiler } from '../../hooks/usePlaygroundCompiler';
 import CodeEditor from './CodeEditor';
 import { EditorConfigManager, PLAYGROUND_PRESETS, type PlaygroundPreset, toMonacoEditorOptions } from './EditorConfig';
 import { kernelDiagnosticsToMarkers } from './kernelMarkers';
 import { KernelStatusBar } from './KernelStatusBar';
-import { useTypeAtCursor } from '../../hooks/useCompilerKernel';
-import { useLocalStorage } from '../../hooks/useLocalStorage';
-import { usePlaygroundCompiler } from '../../hooks/usePlaygroundCompiler';
 
 import type { CodeEditorHandle, CodeEditorPosition } from './CodeEditor';
 import type React from 'react';
