@@ -3,8 +3,8 @@
 import { Editor } from '@monaco-editor/react';
 import { useRef, useEffect, useState, useCallback, useMemo, useImperativeHandle, forwardRef } from 'react';
 
-import { configureMonacoLoader } from './monacoLoader';
 import { useDarkMode } from '../../hooks/useDarkMode';
+import { configureMonacoLoader } from './monacoLoader';
 
 import type { OnMount, BeforeMount, OnChange, Monaco } from '@monaco-editor/react';
 import type { editor, languages, IDisposable, IRange, Selection } from 'monaco-editor';
