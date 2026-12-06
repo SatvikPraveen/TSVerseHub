@@ -12,7 +12,7 @@ import { loader } from '@monaco-editor/react';
  * path keeps the runtime and the types on the same release; a unit test fails
  * when this constant drifts from the installed package.
  */
-export const MONACO_VERSION = '0.57.0';
+export const MONACO_VERSION = '0.58.0';
 
 export const MONACO_VS_PATH = `https://cdn.jsdelivr.net/npm/monaco-editor@${MONACO_VERSION}/min/vs`;
 
