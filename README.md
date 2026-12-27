@@ -179,3 +179,7 @@ If you use TSVerseHub in teaching or research, please cite it. Metadata is in [C
 ## License
 
 MIT © 2025–2026 [Satvik Praveen](https://github.com/SatvikPraveen)
+
+---
+
+If this was useful, a star helps others find it.
